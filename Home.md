@@ -15,10 +15,14 @@ DB에 저장되어 있는 모든 정보를 보여준다.
 ### 2. 학기별 이수 학점 조회
 학기별로 이수한 학점을 보여주고 선택시 학기별로 수강한 과목 리스트를 보여준다.
 <br>/HelloSpringMVC/src/main/webapp/WEB-INF/views/semestergrade.jsp
-/HelloSpringMVC/src/main/webapp/WEB-INF/views/semestergradedetail.jsp
+<br>/HelloSpringMVC/src/main/webapp/WEB-INF/views/semestergradedetail.jsp
 ### 3. 이수 구분별 학점 조회
 이수 구분 별로 수강한 학점과 총 학점을 보여준다.
+<br>/HelloSpringMVC/src/main/webapp/WEB-INF/views/divisiongrade.jsp
 ### 4. 수강신청하기
 다음 학기에 수강할 과목의 코드, 과목이름, 이수구분, 학점을 입력하여 DB에 저장한다.
+<br>/HelloSpringMVC/src/main/webapp/WEB-INF/views/registercourse.jsp
+<br>/HelloSpringMVC/src/main/webapp/WEB-INF/views/registeredcourse.jsp
 ### 5. 수강신청 조회
 수강신청한 과목들을 보여준다.
+<br>/HelloSpringMVC/src/main/webapp/WEB-INF/views/checkregister.jsp
