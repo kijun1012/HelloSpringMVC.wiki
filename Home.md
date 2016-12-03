@@ -6,7 +6,7 @@
 3. 이수 구분별 학점 조회
 4. 수강신청하기
 5. 수강신청 조회
-/HelloSpringMVC/src/main/webapp/WEB-INF/views/home.jsp
+<br>/HelloSpringMVC/src/main/webapp/WEB-INF/views/home.jsp
 
 ## 상세 정보
 ### 1. 모든 과목 정보 보기
